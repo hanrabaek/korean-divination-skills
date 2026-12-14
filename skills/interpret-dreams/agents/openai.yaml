@@ -1,0 +1,4 @@
+interface:
+  display_name: "해몽과 꿈풀이"
+  short_description: "꿈속 사건과 감정을 복원하고 민속 풀이와 개인의 연상을 비교한다"
+  default_prompt: "$interpret-dreams 반복되는 꿈에서 달라진 행동을 중심으로 두 해석을 비교해 줘."
