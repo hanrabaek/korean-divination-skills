@@ -1,0 +1,4 @@
+interface:
+  display_name: "택일과 길일"
+  short_description: "후보일의 현실 조건과 음력·손 없는 날·간지 기준을 구분해 비교한다"
+  default_prompt: "$compare-auspicious-dates 이사 후보일의 손 없는 날 여부와 비용 차이를 비교해 줘."
