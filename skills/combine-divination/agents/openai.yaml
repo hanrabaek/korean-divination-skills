@@ -1,0 +1,4 @@
+interface:
+  display_name: "통합점술"
+  short_description: "질문에 맞는 여러 점법을 선택하고 공통점·차이·미확인 항목을 종합한다"
+  default_prompt: "$combine-divination 통합점술로 다음 달 흐름을 보고 서로 다른 해석까지 알려 줘."
