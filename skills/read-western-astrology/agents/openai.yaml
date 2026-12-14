@@ -1,0 +1,4 @@
+interface:
+  display_name: "서양 점성술"
+  short_description: "출생 차트와 트랜짓의 각도·오브·하우스 근거를 검토한다"
+  default_prompt: "$read-western-astrology 출생 차트와 트랜짓 사이에서 오브가 좁은 각부터 짚어 줘."
