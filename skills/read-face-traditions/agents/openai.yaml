@@ -1,0 +1,4 @@
+interface:
+  display_name: "관상과 인상"
+  short_description: "얼굴에서 관찰되는 요소와 전통 관상 용어의 의미를 구분한다"
+  default_prompt: "$read-face-traditions 이 초상에서 삼정과 오관이 무엇을 가리키는지 짚어 줘."
