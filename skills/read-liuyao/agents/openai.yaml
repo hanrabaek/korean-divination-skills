@@ -1,0 +1,4 @@
+interface:
+  display_name: "육효점"
+  short_description: "팔궁과 납지를 배치하고 세응·육친·동효를 따라 용신을 살핀다"
+  default_prompt: "$read-liuyao 육효 기록에서 세응과 육친을 구하고 용신을 골라 줘."
