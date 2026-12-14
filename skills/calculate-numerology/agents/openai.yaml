@@ -1,0 +1,4 @@
+interface:
+  display_name: "수비학"
+  short_description: "생명경로수와 개인 연·월·일수를 계산하고 환원 방식을 비교한다"
+  default_prompt: "$calculate-numerology 달력연도 기준으로 개인 연수와 월수를 계산해 줘."
