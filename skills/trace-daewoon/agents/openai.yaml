@@ -1,0 +1,4 @@
+interface:
+  display_name: "대운과 세운"
+  short_description: "순역과 기운 시점을 계산하고 대운·세운·월운·일진을 겹쳐 읽는다"
+  default_prompt: "$trace-daewoon 두 대운의 전환 구간에서 세운 해석이 어떻게 바뀌는지 봐 줘."
