@@ -1,0 +1,4 @@
+interface:
+  display_name: "주역점"
+  short_description: "동전 여섯 번의 기록을 본괘와 지괘로 바꾸고 효사를 해석한다"
+  default_prompt: "$cast-iching 아래에서 위로 얻은 여섯 값을 바탕으로 본괘와 변효를 풀이해 줘."
