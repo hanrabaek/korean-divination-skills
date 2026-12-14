@@ -1,0 +1,4 @@
+interface:
+  display_name: "민속점과 점복"
+  short_description: "한국의 점법을 구별하고 전해 들은 점괘와 신점의 맥락을 읽는다"
+  default_prompt: "$interpret-folk-divination 두 사람이 다르게 전한 점괘를 말의 출처에 따라 구분해 줘."
