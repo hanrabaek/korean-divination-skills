@@ -1,0 +1,4 @@
+interface:
+  display_name: "인도 점성술"
+  short_description: "항성황도 달의 위치로 낙샤트라와 비므쇼타리 다샤를 계산한다"
+  default_prompt: "$read-jyotish 달의 항성황경으로 첫 다샤 잔여 기간과 소운을 계산해 줘."
