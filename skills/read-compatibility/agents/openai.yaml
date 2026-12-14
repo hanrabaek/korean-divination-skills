@@ -1,0 +1,4 @@
+interface:
+  display_name: "궁합과 인연"
+  short_description: "생시가 빠진 경우까지 고려해 두 사람의 궁합과 관계 선택을 살핀다"
+  default_prompt: "$read-compatibility 한쪽 생시를 모르는 두 사람의 궁합을 확인할 수 있는 범위에서 봐 줘."
