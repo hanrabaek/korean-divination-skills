@@ -1,0 +1,4 @@
+interface:
+  display_name: "오라클 카드"
+  short_description: "사용자가 정한 덱이나 독자적인 상징 카드로 질문을 구체화한다"
+  default_prompt: "$draw-oracle 오라클 카드 두 장으로 내가 놓친 점과 확인할 행동을 짚어 줘."
