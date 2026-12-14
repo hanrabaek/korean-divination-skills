@@ -1,0 +1,4 @@
+interface:
+  display_name: "기간별 운세"
+  short_description: "오늘부터 장기 흐름까지 기회와 부담을 나눠 보고 시기별로 비교한다"
+  default_prompt: "$plan-fortune 다음 분기 운세를 월별 기회와 부담, 주목할 날로 정리해 줘."
