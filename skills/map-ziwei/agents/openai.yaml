@@ -1,0 +1,4 @@
+interface:
+  display_name: "자미두수"
+  short_description: "음력 자료로 명궁·신궁과 열네 주성을 놓고 삼방사정을 읽는다"
+  default_prompt: "$map-ziwei 이 명반에서 관록궁과 재백궁이 어떻게 이어지는지 봐 줘."
