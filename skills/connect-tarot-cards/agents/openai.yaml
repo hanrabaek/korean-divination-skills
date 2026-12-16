@@ -1,0 +1,4 @@
+interface:
+  display_name: "타로 조합 풀이"
+  short_description: "자리 사이의 충돌과 반복을 읽고 원소 관계와 순서를 대조한다"
+  default_prompt: "$connect-tarot-cards 탑과 별의 순서를 바꾸면 해석이 어떻게 달라져?"
