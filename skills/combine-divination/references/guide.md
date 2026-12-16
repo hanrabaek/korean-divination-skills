@@ -16,6 +16,10 @@
 | 주역 | cast-iching | 여섯 효로 본괘와 변효 해석 |
 | 육효 | read-liuyao | 같은 여섯 효와 점시로 세응·용신 확인 |
 | 타로 | draw-tarot | 카드와 배열, 선택지 비교 |
+| 타로 카드 | lookup-tarot-cards | 78장 정역과 덱 구별 |
+| 타로 배치 | map-tarot-spreads | 장수와 역할, 좌표, 읽는 순서 |
+| 타로 조합 | connect-tarot-cards | 충돌과 반복, 원소 관계 |
+| 타로 주제 | guide-tarot-questions | 질문별 조건과 확인할 사실 |
 | 오라클 | draw-oracle | 덱에서 얻은 상징과 질문 |
 | 관상 | read-face-traditions | 사진 관찰과 상법의 문화적 설명 |
 | 손금 | read-palm-traditions | 손바닥 주름과 수상 용어 |
