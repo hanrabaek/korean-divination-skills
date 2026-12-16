@@ -1,0 +1,4 @@
+interface:
+  display_name: "질문별 타로 상담"
+  short_description: "연애와 결혼부터 이직과 연간 운세까지 질문에 맞는 기준을 세운다"
+  default_prompt: "$guide-tarot-questions 재회와 결혼을 나눠서 같은 카드로 비교해 줘."
