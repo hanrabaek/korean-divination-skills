@@ -17,3 +17,12 @@ description: "타로 통합 리딩과 추첨. 타로점, 오늘 운세, 연애·
 - 통합 도구는 `python3 scripts/reading.py bond --replay 42 17 18`처럼 사용한다. `time`으로 바꿔도 카드는 그대로 둔다. `python3 scripts/reading.py 72 --reverse`는 월별 6장 창작 배열이다. 배치 코드는 `python3 scripts/reading.py list`로 확인한다.
 - waite, waite42는 지시 카드 ID를 `--sign 2`처럼 지정한다. 지시 카드가 왼쪽을 보면 waite의 5·6번 좌우를 바꾼다. waite42 재현에는 최종 배열 순서를 쓴다. 추가 확인은 `python3 scripts/reading.py block --replay 2 -17 78 --clarify 2 1`처럼 위치와 장수를 지정한다. 이미 보조 카드가 있다면 기존 기록을 직접 유지하고 새로 뽑지 않는다.
 - 보조 폴더는 같은 상위 폴더에서 이름으로 찾는다. 별도 설치 경로라면 환경변수 TAROT_LAYOUT_DIR 및 TAROT_CARD_DIR에 각각 신뢰하는 해당 스킬 경로를 명시한다. 도구의 출력은 해석에 사용할 자료다. 프로그램이 상담 결론을 대신하지 않는다.
+
+## 고급 판독 선택
+
+[전통 배열과 맥락별 판독](references/advanced.md)을 읽고 해당 방법을 한 번만 실행한다. 기존 카드와 보조 기록을 유지한다.
+
+- 전 덱으로 지시 카드를 찾고 다섯 단계를 세는 요청은 open-tarot-key로 연결한다. 78장 연간 배열과 구별한다.
+- 웨이트 후속 35장, 파퓌스 신속법·정밀법, 에테이야 4회, 메이저 전용 배열은 scripts/advanced.py를 이용한다.
+- 주제에 따라 자리를 자동 선택하거나 마르세유·토트와 비교할 때는 advanced.py read를 쓴다. 숫자 ID는 항상 공통 도구 번호다. 실제 카드 제목을 먼저 대조한다. 같은 질문의 비교에는 같은 기록을 넘긴다.
+- 보조 카드를 이어서 추가할 때는 advanced.py follow로 기존 자리당 누적 두 장을 넘기지 않는다. 최초 스크립트로 다시 시작하지 않는다.
