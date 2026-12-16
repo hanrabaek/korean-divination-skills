@@ -1,6 +1,6 @@
 # 점술의 계산과 해석
 
-**독립 스킬 20개 · 통합점술 1개 · Python 도구 13개**
+**분야별 스킬 24개 · 통합점술 1개 · Python 도구 16개**
 
 같은 동전 여섯 줄에서 주역과 육효는 무엇을 다르게 읽을까? 출생 시각을 모르면 만세력의 어느 부분까지 알 수 있을까? 한국어로 질문을 받아 계산 근거와 전통적 풀이, 아직 모르는 조건을 구별하는 스킬 모음이다.
 
@@ -83,6 +83,22 @@ python3 -m unittest discover -s tests -v
 | 스킬 | 하는 일 | 예시 요청 |
 |---|---|---|
 | [통합점술](skills/combine-divination/SKILL.md) | 질문에 맞는 여러 점법을 선택하고 공통점·차이·미확인 항목을 종합한다 | 통합점술로 다음 달 흐름을 보고 서로 다른 해석까지 알려 줘. |
+
+## 같은 카드로 다른 질문 읽기
+
+[타로 통합](skills/draw-tarot/SKILL.md) · [78장 사전](skills/lookup-tarot-cards/SKILL.md) · [배치](skills/map-tarot-spreads/SKILL.md) · [조합](skills/connect-tarot-cards/SKILL.md) · [질문별 풀이](skills/guide-tarot-questions/SKILL.md)
+
+~~~sh
+python3 skills/draw-tarot/scripts/reading.py time --replay 42 17 18
+python3 skills/draw-tarot/scripts/reading.py bond --replay 42 17 18
+python3 skills/map-tarot-spreads/scripts/layout.py list
+python3 skills/draw-tarot/scripts/reading.py 72 --reverse
+python3 -m unittest discover -s tests -p 'test_tarot.py' -v
+~~~
+
+컵 6·탑·별을 시간순으로 읽으면 별은 회복 전망에 놓인다. 관계 배열에서는 컵 6과 별을 먼저 비교한 다음 탑을 읽는다. 이때 별은 상대가 보인 표현을 살피는 자리여서 재회가 성사된다고 해석할 근거가 되지 않는다.
+
+프로그램은 카드와 해석 단서, 배치 및 읽기 순서를 JSON으로 출력한다. 실제 풀이에는 질문과 자리의 맥락이 필요하다. 통합 프로그램은 사전과 배치 폴더가 필요하다. 27개 이름이 있는 배열 중 웨이트의 두 방식은 III.7과 III.8을 참고했다. [배열 안내](skills/map-tarot-spreads/references/guide.md)에서 출처와 변형을 구분한다. 정수로 지정하는 1~78장 배열은 모두 자체 설계다. 72장은 열두 달에 각 여섯 자리, 78장은 여기에 결산 여섯 자리를 더한다. 황금새벽회의 전 덱 카운팅은 포함하지 않는다.
 
 ## 검증 범위
 
