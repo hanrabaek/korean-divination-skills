@@ -1,0 +1,4 @@
+interface:
+  display_name: "타로 배열 설계"
+  short_description: "한 장부터 전 덱까지 자리와 좌표를 정하고 읽는 순서를 제시한다"
+  default_prompt: "$map-tarot-spreads 같은 세 장으로 연애와 시간 흐름을 각각 배열해 줘."
