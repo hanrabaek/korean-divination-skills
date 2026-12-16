@@ -1,6 +1,6 @@
 # 점술의 계산과 해석
 
-**분야별 스킬 25개 · 통합점술 1개 · Python 도구 17개**
+**분야별 스킬 25개 · 통합점술 1개 · Python 도구 18개**
 
 같은 동전 여섯 줄에서 주역과 육효는 무엇을 다르게 읽을까? 출생 시각을 모르면 만세력의 어느 부분까지 알 수 있을까? 한국어로 질문을 받아 계산 근거와 전통적 풀이, 아직 모르는 조건을 구별하는 스킬 모음이다.
 
@@ -99,6 +99,22 @@ python3 -m unittest discover -s tests -p 'test_tarot.py' -v
 컵 6·탑·별을 시간순으로 읽으면 별은 회복 전망에 놓인다. 관계 배열에서는 컵 6과 별을 먼저 비교한 다음 탑을 읽는다. 이때 별은 상대가 보인 표현을 살피는 자리여서 재회가 성사된다고 해석할 근거가 되지 않는다.
 
 프로그램은 카드와 해석 단서, 배치 및 읽기 순서를 JSON으로 출력한다. 실제 풀이에는 질문과 자리의 맥락이 필요하다. 통합 프로그램은 사전과 배치 폴더가 필요하다. 27개 이름이 있는 배열 중 웨이트의 두 방식은 III.7과 III.8을 참고했다. [배열 안내](skills/map-tarot-spreads/references/guide.md)에서 출처와 변형을 구분한다. 정수로 지정하는 1~78장 배열은 모두 자체 설계다. 72장은 열두 달에 각 여섯 자리, 78장은 여기에 결산 여섯 자리를 더한다. 황금새벽회 계열의 카운팅에는 별도의 [전 덱 판독](skills/open-tarot-key/SKILL.md)을 사용한다.
+
+### 전통 배열과 질문별 판독
+
+[고급 판독 안내](skills/draw-tarot/references/advanced.md)에서 기존 카드를 유지하는 방법과 원전별 차이를 확인할 수 있다. 다음 도구는 29개 질문 유형, RWS·마르세유·토트의 판본별 단서, 원소 비교와 누적 보조 카드 처리를 지원한다.
+
+~~~sh
+python3 skills/draw-tarot/scripts/advanced.py read --topic 결혼 --layout bond --replay 42 17 18
+python3 skills/draw-tarot/scripts/advanced.py read --topic 연간 --layout 72
+python3 skills/draw-tarot/scripts/advanced.py waite77 --sign 2
+python3 skills/draw-tarot/scripts/advanced.py papus7 --suit 컵
+python3 skills/draw-tarot/scripts/advanced.py papus19 --sign 2
+python3 skills/draw-tarot/scripts/advanced.py etteilla3
+python3 skills/draw-tarot/scripts/advanced.py test
+~~~
+
+웨이트의 후속 35장은 첫 42장과 지시 카드를 제외한다. 에테이야의 네 차례 배열은 파퓌스가 소개한 절차를 사용한다. 세 번째 배열은 원문에 명시된 짝만 복원했다. 메이저만 쓰는 major22는 창작 배열이다.
 
 ### 지시 카드로 전 덱 읽기
 
