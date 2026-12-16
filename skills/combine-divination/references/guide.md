@@ -16,6 +16,7 @@
 | 주역 | cast-iching | 여섯 효로 본괘와 변효 해석 |
 | 육효 | read-liuyao | 같은 여섯 효와 점시로 세응·용신 확인 |
 | 타로 | draw-tarot | 카드와 배열, 선택지 비교 |
+| 타로 전 덱 판독 | open-tarot-key | 지시 카드, 5단계 카운팅, 36데칸 페어링 |
 | 타로 카드 | lookup-tarot-cards | 78장 정역과 덱 구별 |
 | 타로 배치 | map-tarot-spreads | 장수와 역할, 좌표, 읽는 순서 |
 | 타로 조합 | connect-tarot-cards | 충돌과 반복, 원소 관계 |
