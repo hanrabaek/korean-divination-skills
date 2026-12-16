@@ -202,7 +202,7 @@ class Draws(unittest.TestCase):
 class Contents(unittest.TestCase):
     def test_catalog(self):
         skills=sorted(SKILLS.glob("*/SKILL.md"))
-        self.assertEqual(len(skills),21)
+        self.assertEqual(len(skills),25)
         routes=(SKILLS/"combine-divination/references/guide.md").read_text(encoding="utf8")
         for main in skills:
             name=main.parent.name
