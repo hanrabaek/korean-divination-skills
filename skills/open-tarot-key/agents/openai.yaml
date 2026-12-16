@@ -1,0 +1,4 @@
+interface:
+  display_name: "타로 전 덱 판독"
+  short_description: "황금새벽회 계열의 다섯 단계로 지시 카드를 찾고 순서와 짝을 계산한다"
+  default_prompt: "$open-tarot-key 전 덱을 이용해 다섯 단계로 판독하고 각 단계의 근거를 보여 줘."
