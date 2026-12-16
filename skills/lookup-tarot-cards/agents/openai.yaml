@@ -1,0 +1,4 @@
+interface:
+  display_name: "타로 78장 사전"
+  short_description: "카드별 그림과 정역 의미를 찾고 덱별 번호와 궁정 호칭을 대조한다"
+  default_prompt: "$lookup-tarot-cards 마르세유와 웨이트의 8번 카드가 어떻게 다른지 알려 줘."
